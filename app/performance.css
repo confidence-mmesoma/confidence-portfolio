@@ -1,0 +1,34 @@
+/* Performance optimizations - separate from Tailwind */
+
+/* Reduce animations for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  * {
+    cursor: auto !important;
+  }
+}
+
+/* Desktop cursor optimization */
+@media (min-width: 768px) and (pointer: fine) {
+  * {
+    cursor: none !important;
+  }
+}
+
+/* Reduce animation complexity on low-end mobile devices */
+@media (max-width: 640px) {
+  * {
+    animation-duration: 0.5s !important;
+  }
+}
