@@ -157,7 +157,20 @@ html {
 
 .marquee {
   width: max-content;
-  animation: marquee 28s linear infinite;
+  will-change: transform;
+  animation: marquee 50s linear infinite;
+}
+
+@media (min-width: 640px) {
+  .marquee {
+    animation-duration: 28s;
+  }
+}
+
+@media (max-width: 639px) {
+  .marquee {
+    animation-duration: 50s !important;
+  }
 }
 
 .marquee:hover {
