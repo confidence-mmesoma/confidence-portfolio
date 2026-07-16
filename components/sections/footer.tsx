@@ -126,8 +126,6 @@ export function Footer() {
 
           <div className="flex flex-col gap-6 text-sm text-muted-foreground lg:flex-row lg:items-center lg:justify-between">
             <p>&copy;2026 Confidence Mmesoma. All rights reserved.</p>
-
-            <p>Software Development. Problem Solving. Modern Experiences.</p>
           </div>
         </Container>
       </footer>

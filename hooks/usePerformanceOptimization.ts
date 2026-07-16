@@ -1,9 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-
-/**
- * Hook to defer non-critical animations and visual effects
- * until the page is fully interactive
- */
 export function useDeferredAnimation(shouldAnimate: boolean = true) {
   const ref = useRef<boolean>(false);
 
@@ -24,9 +19,6 @@ export function useDeferredAnimation(shouldAnimate: boolean = true) {
   return ref.current && shouldAnimate;
 }
 
-/**
- * Hook to detect if device prefers reduced motion
- */
 export function useReducedMotion() {
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
 
@@ -45,9 +37,6 @@ export function useReducedMotion() {
   return prefersReducedMotion;
 }
 
-/**
- * Hook to detect network connection quality
- */
 export function useConnectionType() {
   const [isSlowConnection, setIsSlowConnection] = useState(false);
 
