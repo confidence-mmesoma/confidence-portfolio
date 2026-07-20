@@ -91,7 +91,7 @@ export function Footer() {
                 </li>
 
                 <li>
-                  <Link href="https://wa.me/234XXXXXXXXXX">WhatsApp</Link>
+                  <Link href="https://wa.me/2349042697024">WhatsApp</Link>
                 </li>
 
                 <li>
@@ -104,7 +104,7 @@ export function Footer() {
                 </li>
 
                 <li>
-                  <Link href="https://github.com/" target="_blank">
+                  <Link href="https://github.com/confidence-mmesoma" target="_blank">
                     GitHub
                   </Link>
                 </li>

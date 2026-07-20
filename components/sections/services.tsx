@@ -180,9 +180,6 @@ function MobileAccordion() {
                   className="overflow-hidden"
                 >
                   <div className="pb-5">
-                    <p className="mb-4 text-xs text-muted-foreground">
-                      {service.description}
-                    </p>
                     <ServiceDetail service={service} />
                   </div>
                 </motion.div>

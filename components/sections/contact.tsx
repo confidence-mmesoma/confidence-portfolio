@@ -45,7 +45,7 @@ const contacts = [
     title: "GitHub",
     value: "@Confidence",
     icon: FaGithub,
-    link: "https://github.com",
+    link: "https://github.com/confidence-mmesoma",
   },
 ];
 
