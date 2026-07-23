@@ -9,57 +9,80 @@ import { Reveal } from "@/components/shared/reveal";
 
 const projects = [
   {
-    id: "01",
-    category: "FULL-STACK / NEXT.JS",
-    title: "SportSync Arena",
-    description:
-      "Full-stack SaaS platform for discovering and hosting football matches, with split payments, QR ticketing and player verification.",
+  id: "01",
+  category: "FULL-STACK HEALTHCARE PLATFORM",
 
-    tags: ["Next.js", "Events", "Payments"],
+  title: "CosmicForge HealthNet",
 
-    url: "/projects",
-  },
+  description:
+    "A modern telemedicine platform connecting patients, doctors, laboratories, and pharmacies through secure digital healthcare services, online consultations, appointment scheduling, and integrated patient management.",
+
+  tags: [
+    "Next.js",
+    "Telemedicine",
+    "Healthcare",
+    "SaaS",
+  ],
+
+  url: "https://www.cosmicforge-healthnet.com/",
+},
+
+ {
+  id: "02",
+  category: "MULTI-VENDOR E-COMMERCE PLATFORM",
+
+  title: "De Prince Global Shop",
+
+  description:
+    "A modern multi-vendor e-commerce marketplace built to deliver a seamless online shopping experience with secure payments, product discovery, vendor management, order tracking, and responsive shopping across multiple product categories.",
+
+  tags: [
+    "Next.js",
+    "E-Commerce",
+    "Marketplace",
+    "Payments",
+  ],
+
+  url: "https://deprinceglobal.shop/",
+},
+
+ {
+  id: "03",
+  category: "FURNITURE E-COMMERCE WEBSITE",
+
+  title: "Red Oak Furnitures",
+
+  description:
+    "A premium furniture e-commerce experience showcasing modern home and office collections with intuitive product browsing, responsive design, and a seamless shopping journey tailored for customers.",
+
+  tags: [
+    "React",
+    "E-Commerce",
+    "UI/UX",
+    "Responsive",
+  ],
+
+  url: "https://redoakfurnitures.netlify.app/",
+},
 
   {
-    id: "02",
-    category: "SAAS PLATFORM",
-    title: "Payroll Management System",
+  id: "04",
+  category: "CORPORATE BUSINESS WEBSITE",
 
-    description:
-      "HR SaaS tool for generating accurate payslips, employee records, salary tax deductions, automated calculations and PDF exports.",
+  title: "Esthington Group",
 
-    tags: ["Next.js", "Payroll", "UI/UX"],
+  description:
+    "A modern corporate website designed to showcase the company's services, industry expertise, and business solutions through a professional, responsive, and conversion-focused user experience.",
 
-    url: "/projects",
-  },
+  tags: [
+    "PHP",
+    "Corporate",
+    "Responsive",
+    "Business",
+  ],
 
-  {
-    id: "03",
-    category: "PORTFOLIO WEBSITE",
-
-    title: "Personal Brand Portfolio",
-
-    description:
-      "Modern portfolio experience showcasing projects, technical expertise and digital products through an engaging user interface.",
-
-    tags: ["React", "Portfolio", "UI/UX"],
-
-    url: "/projects",
-  },
-
-  {
-    id: "04",
-    category: "PORTFOLIO WEBSITE",
-
-    title: "Personal Brand Portfolio",
-
-    description:
-      "Modern portfolio experience showcasing projects, technical expertise and digital products through an engaging user interface.",
-
-    tags: ["React", "Portfolio", "UI/UX"],
-
-    url: "/projects",
-  },
+  url: "https://esthington-group.kesug.com/index.php?i=3",
+},
 ];
 
 export function Projects() {
