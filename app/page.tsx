@@ -1,5 +1,6 @@
 import dynamic from "next/dynamic";
 import { Hero } from "@/components/sections/hero";
+import Script from "next/script";
 
 // Dynamically import below-the-fold components with lazy loading
 const Services = dynamic(
@@ -51,6 +52,37 @@ export default function Home() {
       <About />
       <Contact />
       <Footer />
+
+      <Script
+        id="person-schema"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Person",
+            name: "Confidence Mmesoma",
+            jobTitle: "Full Stack Developer",
+            url: "https://confidence-portfolio-rho.vercel.app",
+            image: "https://confidence-portfolio-rho.vercel.app/profile.png",
+            sameAs: [
+              "https://github.com/confidence-mmesoma/",
+              "https://www.linkedin.com/in/confidence-mmesoma/",
+              "https://x.com/mellydottech",
+            ],
+            knowsAbout: [
+              "React",
+              "Next.js",
+              "TypeScript",
+              "JavaScript",
+              "Node.js",
+              "Express.js",
+              "PostgreSQL",
+              "Tailwind CSS",
+              "REST APIs",
+            ],
+          }),
+        }}
+      />
     </>
   );
 }

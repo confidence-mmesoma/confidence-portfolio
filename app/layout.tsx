@@ -14,41 +14,49 @@ import { cn } from "@/lib/utils";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-sans",
-  display: "swap", // Use system font while loading
+  display: "swap",
   preload: true,
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://confidence-mmesoma.com"),
+  metadataBase: new URL("https://confidence-portfolio-rho.vercel.app"),
   title: {
     default: "Confidence Mmesoma | Software Developer",
     template: "%s | Confidence Mmesoma",
   },
   description:
-    "Software Developer building scalable web products and seamless digital experiences. React, Next.js, TypeScript specialist.",
+    "Software Developer building scalable web products and seamless digital experiences. React, Next.js, JavaScript specialist.",
   keywords: [
     "Software Developer",
     "Frontend Developer",
     "React Developer",
     "Next.js Developer",
-    "TypeScript Developer",
+    "JavaScript Developer",
+    "Node.js",
+    "Website Developer",
     "Web Developer",
+    "Confidence Mmesoma",
+    "Business Website Developer",
+    "Web Application Developer",
   ],
   authors: [{ name: "Confidence Mmesoma" }],
   creator: "Confidence Mmesoma",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://confidence-mmesoma.com",
+    url: "https://confidence-portfolio-rho.vercel.app",
     siteName: "Confidence Mmesoma",
     title: "Confidence Mmesoma | Software Developer",
     description:
       "Software Developer building scalable web products and seamless digital experiences.",
   },
-  twitter: {
-    card: "summary_large_image",
-    creator: "@confidence",
-  },
+ twitter: {
+  card: "summary_large_image",
+  title: "Mellydottech",
+  description:
+    "Full Stack Developer building scalable web applications.",
+  images: ["/og-image.png"],
+},
   viewport: {
     width: "device-width",
     initialScale: 1,

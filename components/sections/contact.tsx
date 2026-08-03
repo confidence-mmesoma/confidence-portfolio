@@ -31,9 +31,9 @@ const contacts = [
   },
   {
     title: "X",
-    value: "@MellyWeb3_",
+    value: "@Mellydottech",
     icon: FaXTwitter,
-    link: "https://x.com/MellyWeb3_",
+    link: "https://x.com/Mellydottech",
   },
   {
     title: "LinkedIn",
